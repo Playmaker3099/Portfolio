@@ -1,0 +1,144 @@
+🟥 🎨 UFC-Inspired Color Palette
+✅ Core colors (use these 90% of the time)
+
+Primary Red: #D20A0A
+
+Black (background): #0B0B0B (softer than pure black)
+
+Dark Gray (cards): #1A1A1A
+
+White (text): #FFFFFF
+
+Light Gray (secondary text): #BFBFBF
+
+⚡ Optional accent (use sparingly)
+
+Muted Red: #F04444 (hover/secondary highlight)
+
+🧱 Layout that works (very important)
+🔝 Top row (impact first)
+
+KPI Cards:
+
+Total Sales
+
+Profit
+
+Orders
+
+Growth %
+
+👉 Style:
+
+Background: dark gray
+
+Text: white
+
+Important numbers: red
+
+📈 Middle section (main story)
+
+Line chart → Sales over time
+
+👉 Style:
+
+Line: red
+
+Gridlines: subtle gray
+
+Background: black
+
+📊 Bottom section (breakdown)
+
+Bar chart → Sales by product
+
+Bar chart → Sales by region
+
+👉 Style:
+
+Bars: white or light gray
+
+Highlight top performer: red
+
+🎛️ Filters (top or left)
+
+Date slicer
+
+Region
+
+Category
+
+👉 Style:
+
+Background: dark gray
+
+Selected: red highlight
+
+🔥 Visual styling tips (this is what makes it look “UFC”)
+1. High contrast
+
+UFC branding is bold:
+
+Dark background + bright text
+
+Avoid mid-tone muddy colors
+
+2. Strong typography feel
+
+Use bold titles
+
+ALL CAPS works well for headings:
+
+“TOTAL REVENUE”
+
+“SALES PERFORMANCE”
+
+3. Use red strategically (most important rule)
+
+Only use red for:
+
+Key metrics
+
+Important highlights
+
+Trends you want attention on
+
+❌ Don’t:
+
+Make all charts red
+
+Use red for everything
+
+4. Add subtle separators
+
+Use thin lines or spacing:
+
+Color: #2A2A2A
+
+Helps structure without clutter
+
+🧠 Example visual hierarchy
+[ TOTAL SALES ]   [ PROFIT ]   [ ORDERS ]   [ GROWTH ]
+
+        SALES TREND (RED LINE CHART)
+
+[ SALES BY PRODUCT ]     [ SALES BY REGION ]
+⚙️ Bonus: Power BI Theme JSON (plug-and-play)
+
+You can paste this into Power BI:
+
+{
+  "name": "UFC Theme",
+  "dataColors": ["#D20A0A", "#FFFFFF", "#BFBFBF"],
+  "background": "#0B0B0B",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#D20A0A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": [{"solid": {"color": "#FFFFFF"}}],
+        "fontSize": 12
+      }
+    }
+  }
+}

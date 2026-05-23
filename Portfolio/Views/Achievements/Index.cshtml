@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Portfolio.Models.Achievement>
+
+@{
+    ViewData["Title"] = "Index";
+
+    var secretKey = "MyProjectSecret";
+    var isAdmin = Context.Request.Query["key"] == secretKey;
+}
+
+<h1>Achievements</h1>
+
+@if (isAdmin)
+{
+    <p>
+        <a asp-action="Create" class="btn btn-outline-primary">Create New</a>
+    </p>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Completed</th>
+            <th>Institute</th>
+            <th>Year</th>
+            @if (isAdmin)
+            {
+                <th>Actions</th>
+            }
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Achievement_Name</td>
+                <td>@item.Achievement_IsCompleted</td>
+                <td>@item.Achievement_Institute</td>
+                <td>@item.Achievement_Year</td>
+
+                @if (isAdmin)
+                {
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                        <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    </td>
+                }
+            </tr>
+        }
+    </tbody>
+</table>

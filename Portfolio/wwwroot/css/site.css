@@ -1,0 +1,186 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin:0px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.bg-cover {
+    background-image: url('/images/mads-schmidt-rasmussen-6YmzwamGzCg-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* Card base shadow like Tailwind */
+.shadow-offset {
+    box-shadow: 10px 10px 0px black;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Navbar link shadow like Tailwind */
+.shadow-nav {
+    box-shadow: 8px 8px 0px black;
+    transition: all 0.3s ease-in-out;
+}
+
+    /* Hover effect: smaller shadow + translation */
+    .shadow-nav:hover {
+        box-shadow: 5px 5px 0px black;
+        transform: translate(5px, 5px);
+    }
+
+/* Base shadow for cards (like Tailwind offset shadow) */
+.card.shadow-offset {
+    box-shadow: 10px 10px 0px black; /* bold offset shadow */
+    transition: all 0.3s ease-in-out; /* smooth hover transition */
+}
+
+    /* Hover effect: smaller shadow + slight movement */
+    .card.shadow-offset:hover {
+        box-shadow: 5px 5px 0px black;
+        transform: translate(5px, 5px);
+    }
+    /* Hover effect: smaller shadow + translation */
+    .shadow-offset:hover {
+        box-shadow: 5px 5px 0px black;
+        transform: translate(5px, 5px);
+    }
+
+/* Tag/badge shadows */
+.badge-shadow {
+    box-shadow: 4px 4px 0px black;
+    transition: all 0.2s ease-in-out;
+}
+
+.badge-shadow:hover {
+        box-shadow: 2px 2px 0px black;
+        transform: translate(2px, 2px);
+}
+/* Certificate & Achievement Card Shadow */
+.card-shadow {
+    box-shadow: 8px 8px 0px black;
+    transition: all 0.3s ease-in-out;
+}
+
+    .card-shadow:hover {
+        box-shadow: 4px 4px 0px black;
+        transform: translate(4px, 4px);
+    }
+
+/* Achievement Card Shadow (slightly bigger for effect) */
+.achievement-shadow {
+    box-shadow: 10px 10px 0px black;
+    transition: all 0.3s ease-in-out;
+}
+
+    .achievement-shadow:hover {
+        box-shadow: 5px 5px 0px black;
+        transform: translate(5px, 5px);
+    }
+
+/* Image styling */
+.card-img-custom {
+    border: 2px solid black;
+    border-radius: 0.25rem; /* Bootstrap rounded-sm equivalent */
+}
+
+header {
+    position: relative; /* or fixed if you want it to stay on top while scrolling */
+    z-index: 10; /* must be higher than particles background (-1) */
+}
+
+/* Full-screen background */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    pointer-events: none;
+    left: 0;
+    /*background: #ffffff; /* white background */
+    z-index: -1; /* behind content */
+}
+
+/* Centered content overlay */
+.content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    top: 40%;
+    transform: translateY(-40%);
+    color: #000000; /* black text */
+    font-family: Arial, sans-serif;
+}
+
+    .content h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .content p {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+.blog-card {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeUp 0.5s ease forwards;
+}
+
+    .blog-card:nth-child(1) {
+        animation-delay: 0.05s;
+    }
+
+    .blog-card:nth-child(2) {
+        animation-delay: 0.1s;
+    }
+
+    .blog-card:nth-child(3) {
+        animation-delay: 0.15s;
+    }
+
+    .blog-card:nth-child(4) {
+        animation-delay: 0.2s;
+    }
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+

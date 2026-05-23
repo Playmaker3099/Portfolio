@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Portfolio</title>
+    <script type="importmap"></script>
+    <link rel="icon" type="image/png" sizes="32x32" href="~/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/x-icon" href="~/favicon_io/favicon.ico" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Portfolio.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="min-vh-100 p-4 bg-cover">
+    <header>
+        <nav class="navbar navbar-expand-lg border-bottom border-dark py-3">
+            <div class="container-fluid">
+
+                <!-- Brand
+                <a class="navbar-brand fw-bold fs-4 text-dark"
+                   asp-controller="Home"
+                   asp-action="Index">
+                    ERICK MOGOR | ASPIRING DEVELOPER
+                </a>-->
+                <a class="navbar-brand fw-bold fs-4 text-dark"
+                       asp-controller="Home"
+                       asp-action="Index">
+    
+                    <img src="~/favicon_io/android-chrome-512x512.png"
+                         alt="Logo"
+                         style="height: 60px; margin-right: 10px;" />
+
+                    | ERICK MOGOR 
+                </a>
+
+                <!-- Mobile toggle -->
+                <button class="navbar-toggler border-dark" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Nav links -->
+                <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                    <ul class="navbar-nav gap-3">
+
+                        <!-- Projects -->
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold text-dark border border-dark rounded px-3 py-2 shadow-nav shadow-nav:hover"
+                               asp-controller="Projects"
+                               asp-action="Index">
+                                Portfolio
+                            </a>
+                        </li>
+
+                        <!-- Portfolio (Certifications + Achievements) -->
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold text-dark border border-dark rounded px-3 py-2 shadow-nav shadow-nav:hover"
+                               asp-controller="Home"
+                               asp-action="Portfolio">
+                                Achievements
+                            </a>
+                        </li>
+
+                        <!-- Service
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold text-dark border border-dark rounded px-3 py-2 shadow-nav shadow-nav:hover"
+                               asp-controller="Home"
+                               asp-action="Services">
+                                Services
+                            </a>
+                        </li>-->
+
+                        <!-- About -->
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold text-dark border border-dark rounded px-3 py-2 shadow-nav shadow-nav:hover"
+                               asp-controller="Home"
+                               asp-action="About">
+                                About
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="p-4 min-vh-100 fw-semibold text-dark">
+            <div id="particles-js">
+            </div>
+
+            <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+            <script src="script.js"></script>
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top border-dark mt-5">
+        <div class="container py-4">
+            <div class="row align-items-start">
+
+                <!-- Left -->
+                <div class="col-md-4 fw-bold mb-3 mb-md-0">
+                    <ul class="list-unstyled mb-0">
+                        <li>ERICK MOGOR &copy; 2025 | All Rights Reserved</li>
+                        <li>
+                            Photo by
+                            <a href="https://unsplash.com/@@mvds" target="_blank" class="text-decoration-none">
+                                Mads Schmidt Rasmussen
+                            </a>
+                            on
+                            <a href="https://unsplash.com/photos/a-foggy-landscape-with-trees-in-the-distance-6YmzwamGzCg"
+                               target="_blank"
+                               class="text-decoration-none">
+                                Unsplash
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Middle -->
+                <div class="col-md-4 fw-bold mb-3 mb-md-0">
+                    <p class="mb-0">
+                        Email |
+                        <span class="fw-normal">erickmogor21@gmail.com</span><br />
+                        Site to be UPDATED in the near future.
+                    </p>
+                </div>
+
+                <!-- Right -->
+                <div class="col-md-4 text-md-end">
+                    <a href="https://www.linkedin.com/in/erick-mogor/"
+                       class="text-dark fs-2 me-3"
+                       target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://github.com/Playmaker3099"
+                       class="text-dark fs-2"
+                       target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

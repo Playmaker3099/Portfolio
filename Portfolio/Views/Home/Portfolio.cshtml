@@ -1,0 +1,102 @@
+﻿@model Portfolio.ViewModels.PortfolioViewModel
+
+@{
+    ViewData["Title"] = "Portfolio";
+    //?key=MyPortfolioSecret
+    // Use a secret key instead of plain "admin=true"
+    var secretKey = "MyProjectSecret"; // Change this to a random string
+    var isAdmin = Context.Request.Query["key"] == secretKey;
+}
+
+<h1>Certifications</h1>
+
+@if (isAdmin)
+{
+    <p>
+        <a asp-controller="Certifications" asp-action="Create" class="btn btn-outline-primary">Create New</a>
+    </p>
+}
+
+<div class="row g-4 mb-2">
+    @foreach (var item in Model.Certifications)
+    {
+        <div class="col-md-6 col-lg-4 d-flex">
+            <a href="@item.Link" class="text-decoration-none flex-fill">
+                <div class="card font-bold shadow-sm project-card h-100 d-flex flex-column">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">@item.Title</h5>
+
+                        <p class="card-text flex-grow-1">
+                            @item.Description
+                        </p>
+
+                        <div class="mt-3">
+                            <span class="badge bg-secondary">@item.Year</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        @if (isAdmin)
+        {
+            <div class="card-footer bg-transparent border-0 d-flex gap-2 mb-lg-4">
+                <a asp-controller="Certifications" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Edit</a>
+                <a asp-controller="Certifications" asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-secondary">Details</a>
+                <a asp-controller="Certifications" asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+            </div>
+        }
+    }
+</div>
+
+<br />
+<hr />
+<br />
+
+<h1 class="mt-2">Achievements</h1>
+
+@if (isAdmin)
+{
+    <p>
+        <a asp-controller="Achievements" asp-action="Create" class="btn btn-outline-primary">Create New</a>
+    </p>
+}
+
+<div class="row g-4">
+    @foreach (var item in Model.Achievements)
+    {
+        <div class="col-md-6 col-lg-4 d-flex">
+            <div class="card shadow-sm project-card h-100 d-flex flex-column flex-fill">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">@item.Achievement_Name</h5>
+
+                    <p class="card-text flex-grow-1">
+                        @item.Achievement_Institute
+                    </p>
+
+                    <div class="mt-3">
+                        <span class="badge bg-secondary">@item.Achievement_Year</span>
+
+                        @if (item.Achievement_IsCompleted)
+                        {
+                            <span class="badge bg-success">Completed</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-warning text-dark">In Progress</span>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @if (isAdmin)
+        {
+            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+                <a asp-controller="Achievements" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Edit</a>
+                <a asp-controller="Achievements" asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-secondary">Details</a>
+                <a asp-controller="Achievements" asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+            </div>
+        }
+    }
+</div>

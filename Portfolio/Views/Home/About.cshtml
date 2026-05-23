@@ -1,0 +1,136 @@
+﻿@{
+    ViewData["Title"] = "About";
+}
+
+
+<main class="min-vh-100 text-dark position-relative">
+
+    <div class="container-lg px-4 py-5">
+
+        <!-- Header -->
+        <header class="mb-5 text-center">
+            <h1 class="display-5 fw-bold mb-3">About Me</h1>
+            <p class="fs-5 text-muted col-lg-8 mx-auto">
+                Backend-focused software developer and data analytics enthusiast with a passion for building reliable systems and insightful data solutions.
+            </p>
+        </header>
+
+        <!-- Intro & Hobbies (Two Columns) -->
+        <section class="row mb-5 align-items-center">
+            <div class="col-lg-7">
+                <h2 class="fw-bold fs-3 mb-3">Hi, I’m Erick</h2>
+                <p>
+                    I am a developer working across both systems and web applications, with a focus on building reliable and maintainable solutions.
+                    I specialize in full-stack development using <strong>.NET (C#)</strong> and <strong>Python</strong>, creating applications that combine structured backend logic with responsive user interfaces.
+                </p>
+                <p>
+                    My approach centers on clean architecture, scalability, and efficient data handling, enabling me to design systems that perform effectively in real-world environments.
+                    Alongside development, I am building my skills in data analytics using <strong>Power BI</strong>, focusing on transforming data into meaningful insights.
+                </p>
+                <p>
+                    I am particularly interested in the intersection of system development and data, and I aim to deepen my expertise in analytics, progressing toward Business Intelligence and Data Science as I continue to work on data-driven solutions.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <div id="hobbyCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                    <div class="carousel-inner">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <img src="/images/toyota.png" class="d-block w-100 rounded shadow carousel-img" alt="3D Animation" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-src="/images/toyota.png">
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <img src="/images/M30.png" class="d-block w-100 rounded shadow carousel-img" alt="Music" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-src="/images/M30.png">
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-item">
+                            <img src="/images/GTR3.png" id="modalImage"  class="d-block w-100 rounded shadow carousel-img" alt="Gaming" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-src="/images/GTR3.png">
+                        </div>
+
+                    </div>
+
+                    <!-- Carousel controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#hobbyCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#hobbyCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="mb-5">
+            <h2 class="fw-bold fs-2 mb-4">Skills & Technologies</h2>
+            <div class="d-flex flex-wrap gap-2">
+                <!-- Programming -->
+                <span class="badge bg-primary">C#</span>
+                <span class="badge bg-primary">Python</span>
+                <span class="badge bg-primary">HTML</span>
+                <span class="badge bg-primary">CSS</span>
+
+                <!-- Frameworks & Tools -->
+                <span class="badge bg-success">.NET</span>
+                <span class="badge bg-success">ASP.NET Core MVC</span>
+                <span class="badge bg-success">Tailwind CSS</span>
+
+                <!-- Databases & Analytics -->
+                <span class="badge bg-warning text-dark">SQL Server</span>
+                <span class="badge bg-warning text-dark">Power BI</span>
+
+                <!-- Programming Concepts -->
+                <span class="badge bg-secondary">OOP</span>
+                <span class="badge bg-secondary">Backend Architecture</span>
+                <span class="badge bg-secondary">Data Analysis</span>
+
+                <!-- Technician Skills -->
+                <span class="badge bg-dark text-white">Hardware Troubleshooting</span>
+                <span class="badge bg-dark text-white">Networking</span>
+                <span class="badge bg-dark text-white">System Maintenance</span>
+                <span class="badge bg-dark text-white">PC Assembly</span>
+                <span class="badge bg-dark text-white">IT Support</span>
+                <span class="badge bg-dark text-white">Peripheral Setup</span>
+                <span class="badge bg-dark text-white">Software Installation</span>
+                <span class="badge bg-dark text-white">Technical Documentation</span>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section class="mb-5">
+            <h2 class="fw-bold fs-2 mb-4">Hobbies & Interests</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="col">
+                    <div class="card h-100 text-center shadow-offset">
+                        <div class="card-body">
+                            <h5 class="card-title">3D Modelling / Blender</h5>
+                            <p class="card-text">I enjoy creating projects in Blender to explore a new form of creativity and design thinking.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 text-center shadow-offset">
+                        <div class="card-body">
+                            <h5 class="card-title">Drawing</h5>
+                            <p class="card-text">Sketching and digital drawing help me visualize concepts and enhance creativity for development projects.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 text-center shadow-offset">
+                        <div class="card-body">
+                            <h5 class="card-title">Gaming</h5>
+                            <p class="card-text">I like gaming — it's just fun.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</main>

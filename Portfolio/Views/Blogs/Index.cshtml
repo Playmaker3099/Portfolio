@@ -1,0 +1,47 @@
+﻿@model IEnumerable<Portfolio.Models.Blog>
+
+@{
+    ViewData["Title"] = "Blog";
+
+    
+    // Use same secret key across your whole portfolio
+    var secretKey = "MyProjectSecret"; // keep this consistent everywhere
+    var isAdmin = Context.Request.Query["key"] == secretKey;
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<div class="row g-4">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm blog-card">
+                <div class="card-body">
+                    <h5 class="card-title">@item.Title</h5>
+
+                    <p class="card-text text-muted">
+                        @item.Content
+                    </p>
+
+                    <span class="badge @(item.isPublished ? "bg-success" : "bg-secondary")">
+                        @(item.isPublished ? "Published" : "Draft")
+                    </span>
+
+                    <p class="mt-2 small text-muted">
+                        @item.PublishedDate
+                    </p>
+                </div>
+
+                <div class="card-footer bg-transparent border-0 d-flex gap-2">
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Edit</a>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-secondary">Details</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
